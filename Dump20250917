@@ -1,0 +1,90 @@
+-- MySQL dump 10.13  Distrib 8.0.38, for Win64 (x86_64)
+--
+-- Host: localhost    Database: first
+-- ------------------------------------------------------
+-- Server version	5.5.5-10.4.28-MariaDB
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!50503 SET NAMES utf8 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+
+--
+-- Table structure for table `lakhely`
+--
+
+DROP TABLE IF EXISTS `lakhely`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `lakhely` (
+  `lakhelyid` int(11) NOT NULL,
+  `orszag` varchar(45) NOT NULL,
+  `város` varchar(45) NOT NULL,
+  `utca` varchar(45) DEFAULT NULL,
+  `házszám` varchar(45) NOT NULL,
+  `iranyitoszam` varchar(45) NOT NULL,
+  `user_id` int(11) NOT NULL,
+  PRIMARY KEY (`lakhelyid`,`házszám`),
+  KEY `idx_orszag` (`orszag`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `lakhely`
+--
+
+LOCK TABLES `lakhely` WRITE;
+/*!40000 ALTER TABLE `lakhely` DISABLE KEYS */;
+INSERT INTO `lakhely` VALUES (1,'Magyar','Gyál','Katona','23','2360',1),(2,'Rom','Kolozsvár','Vas','69','6767',2),(3,'Német','ige','Kurta','55','78543',3),(4,'Magyar','Budapest','Lakat','22','356',4),(5,'Vlami','Párizs','hid','87','1235',5);
+/*!40000 ALTER TABLE `lakhely` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
+-- Table structure for table `tanulok`
+--
+
+DROP TABLE IF EXISTS `tanulok`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `tanulok` (
+  `idTanulok` int(11) NOT NULL AUTO_INCREMENT,
+  `firstname` varchar(45) NOT NULL,
+  `lastname` varchar(45) NOT NULL,
+  `kor` int(11) DEFAULT NULL,
+  `osztaly` varchar(45) DEFAULT NULL,
+  `nem` varchar(45) NOT NULL,
+  PRIMARY KEY (`idTanulok`,`nem`),
+  KEY `Firstname` (`firstname`)
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `tanulok`
+--
+
+LOCK TABLES `tanulok` WRITE;
+/*!40000 ALTER TABLE `tanulok` DISABLE KEYS */;
+INSERT INTO `tanulok` VALUES (1,'n','laj',14,'8d','ferfi'),(2,'kis','bence',17,'11d','no'),(3,'pa','pál',20,'13g','ferfi'),(4,'lakatos','áron',16,'10t','ferfi'),(5,'veres','dani',50,'13l','no');
+/*!40000 ALTER TABLE `tanulok` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
+-- Dumping routines for database 'first'
+--
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+
+-- Dump completed on 2025-09-17 11:28:20

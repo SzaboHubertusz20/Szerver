@@ -1,0 +1,86 @@
+H:\13 adik\cs\mysql\mysql\bin\Debug\mysql.exe.config
+H:\13 adik\cs\mysql\mysql\bin\Debug\mysql.exe
+H:\13 adik\cs\mysql\mysql\bin\Debug\mysql.pdb
+H:\13 adik\cs\mysql\mysql\bin\Debug\BouncyCastle.Cryptography.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\Google.Protobuf.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\K4os.Compression.LZ4.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\K4os.Compression.LZ4.Streams.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\K4os.Hash.xxHash.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\MySql.Data.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Buffers.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Configuration.ConfigurationManager.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.IO.Pipelines.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Memory.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Numerics.Vectors.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Threading.Tasks.Extensions.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\ZstdSharp.dll
+H:\13 adik\cs\mysql\mysql\bin\Debug\BouncyCastle.Cryptography.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\Google.Protobuf.pdb
+H:\13 adik\cs\mysql\mysql\bin\Debug\Google.Protobuf.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\K4os.Compression.LZ4.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\K4os.Compression.LZ4.Streams.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\K4os.Hash.xxHash.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\MySql.Data.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Buffers.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Configuration.ConfigurationManager.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.IO.Pipelines.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Memory.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Numerics.Vectors.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+H:\13 adik\cs\mysql\mysql\bin\Debug\System.Threading.Tasks.Extensions.xml
+H:\13 adik\cs\mysql\mysql\obj\Debug\mysql.csproj.AssemblyReference.cache
+H:\13 adik\cs\mysql\mysql\obj\Debug\mysql.Form1.resources
+H:\13 adik\cs\mysql\mysql\obj\Debug\mysql.Properties.Resources.resources
+H:\13 adik\cs\mysql\mysql\obj\Debug\mysql.csproj.GenerateResource.cache
+H:\13 adik\cs\mysql\mysql\obj\Debug\mysql.csproj.CoreCompileInputs.cache
+H:\13 adik\cs\mysql\mysql\obj\Debug\mysql.csproj.Up2Date
+H:\13 adik\cs\mysql\mysql\obj\Debug\mysql.exe
+H:\13 adik\cs\mysql\mysql\obj\Debug\mysql.pdb
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\mysql.exe.config
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\mysql.exe
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\mysql.pdb
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\Google.Protobuf.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\MySql.Data.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Buffers.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Diagnostics.DiagnosticSource.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.IO.Pipelines.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Memory.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\ZstdSharp.dll
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\Google.Protobuf.pdb
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\Google.Protobuf.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\MySql.Data.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Buffers.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Diagnostics.DiagnosticSource.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.IO.Pipelines.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Memory.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\obj\Debug\mysql.csproj.AssemblyReference.cache
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\obj\Debug\mysql.Form1.resources
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\obj\Debug\mysql.Properties.Resources.resources
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\obj\Debug\mysql.csproj.GenerateResource.cache
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\obj\Debug\mysql.csproj.CoreCompileInputs.cache
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\obj\Debug\mysql.csproj.Up2Date
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\obj\Debug\mysql.exe
+C:\Users\szahub608\Desktop\Szerver\mysql\mysql\obj\Debug\mysql.pdb
